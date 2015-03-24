@@ -7,12 +7,12 @@ We are using SVN: ensure you have it installed on your system and on your IDE. I
 5. Enter your GitHub username and password to commit changes.
 
 ## Freedom is slavery
-We would like to apply a standard format to our commit messages. Every message shuold be someting like this:        
-         Files added: timeline (partecipant management added)   
-         Files modified: task manager (refactorig)   
-         Tested and working   
-         Other file moved to different packages   
-         TODO: Need to rename method in class timeline   
+We would like to apply a standard format to our commit messages. Every message shuold be something like this:        
+>Files added: timeline (partecipant management added)   
+>Files modified: task manager (refactornig)   
+>Tested and working   
+>Other file moved to different packages   
+>TODO: Need to rename method in class timeline   
 
 ## Ignorance is strength
 We wuold like to work out brillant solutions together. To make it easier, we are going to make every relevant problem to other team mates. So, use the "!" icon in the right sidebar to speak about problems, denouce new ones or set them solved.

@@ -14,7 +14,7 @@ We would like to apply a standard format to our commit messages. Every message s
          Other file moved to different packages
          TODO: Need to rename method in class timeline
 
-## Ignorance is strenght
+## Ignorance is strength
 We wuold like to work out brillant solutions together. To make it easier, we are going to make every relevant problem to other team mates. So, use the "!" icon in the right sidebar to speak about problems, denouce new ones or set them solved.
 
 ## War is peace

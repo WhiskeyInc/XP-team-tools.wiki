@@ -7,7 +7,7 @@ We are using SVN: ensure you have it installed on your system and on your IDE. I
 5. Enter your GitHub username and password to commit changes.
 
 ## Uniquisque suum
-In order to better organize the code, we created two branches: the first one, [XPTT_Web](https://github.com/WhiskeyInc/XP-team-tools/tree/XPTT_Web) is devoted to the web application itself; the second one, [ChaTimer](https://github.com/WhiskeyInc/XP-team-tools/tree/XPTT_Web) is devoted to a java client for the chat and the timer services. 
+In order to better organize the code, we created two branches: the first one, [XPTT_Web](https://github.com/WhiskeyInc/XP-team-tools/tree/XPTT_Web) is devoted to the web application itself; the second one, [ChaTimer](https://github.com/WhiskeyInc/XP-team-tools/tree/ChaTimer) is devoted to a java client for the chat and the timer services. 
 
 ## Freedom is slavery
 We would like to apply a standard format to our commit messages. Every message should be something like this:
